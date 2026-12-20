@@ -1,6 +1,6 @@
 cask "relayout" do
-  version "1.5.0"
-  sha256 "15985b41c5ce11f2c95716593a537282c7059cf8b6c4e6351fb8da53246702a7"
+  version "1.6.0"
+  sha256 "4e4156a3d85f7269dcb1b24f0d9a74f12d61f1855aaefc1c548abee2a5342bd6"
 
   url "https://github.com/vladforfutdinov/reLayout/releases/download/v#{version}/reLayout.dmg"
   name "reLayout"
@@ -8,7 +8,7 @@ cask "relayout" do
   homepage "https://github.com/vladforfutdinov/reLayout"
 
   # Notarized, so no `quarantine` workaround is needed — the cask installs clean.
-  depends_on macos: :ventura
+  depends_on macos: :monterey
 
   app "ReLayout.app"
 
