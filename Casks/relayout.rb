@@ -1,6 +1,6 @@
 cask "relayout" do
-  version "1.6.0"
-  sha256 "4e4156a3d85f7269dcb1b24f0d9a74f12d61f1855aaefc1c548abee2a5342bd6"
+  version "1.7.0"
+  sha256 "fe964b1787d3b058994f695569b801fcc3520934c4ecf05e1bdb6b7a269cde09"
 
   url "https://github.com/vladforfutdinov/reLayout/releases/download/v#{version}/reLayout.dmg"
   name "reLayout"
